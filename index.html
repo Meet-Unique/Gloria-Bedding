@@ -757,7 +757,7 @@
 
           <div style="margin-bottom: 1rem;">
             <strong><i class="fa-solid fa-location-dot"></i> Store Location:</strong><br>
-            <span style="color: var(--text-light)">123 Luxury Lane, Design District, NY 10001</span>
+            <span style="color: var(--text-light)">132103 Panipat-Haryana , India </span>
           </div>
           <div style="margin-bottom: 1rem;">
             <strong><i class="fa-solid fa-envelope"></i> Email Us:</strong><br>
@@ -823,27 +823,27 @@
 
   <script>
     const productsData = [
-      { id: 1, name: 'Egyptian Cotton Bedsheet Set', price: 120, image: 'WhatsApp Image 2026-05-12 at 10.05.34 PM (1).jpeg', category: 'bedsheets' },
-      { id: 2, name: 'Velvet Cushion Cover', price: 35, image: 'WhatsApp Image 2026-05-12 at 10.05.35 PM (1).jpeg', category: 'cushions' },
-      { id: 3, name: 'Luxury Comforter Set', price: 250, image: 'WhatsApp Image 2026-05-12 at 10.05.36 PM (1).jpeg', category: 'comforters' },
-      { id: 4, name: 'Knitted Throw Blanket', price: 80, image: 'WhatsApp Image 2026-05-12 at 10.05.37 PM (1).jpeg', category: 'blankets' },
-      { id: 5, name: 'Silk Pillowcase Pair', price: 60, image: 'WhatsApp Image 2026-05-12 at 10.05.38 PM (1).jpeg', category: 'bedding-sets' },
-      { id: 6, name: 'Linen Duvet Cover', price: 150, image: 'WhatsApp Image 2026-05-12 at 10.05.39 PM (1).jpeg', category: 'bedding-sets' },
-      { id: 7, name: 'Quilted Bedspread', price: 180, image: 'WhatsApp Image 2026-05-12 at 10.05.40 PM.jpeg', category: 'bedsheets' },
-      { id: 8, name: 'Hotel Collection Sheet', price: 140, image: 'WhatsApp Image 2026-05-12 at 10.05.40 PM (1).jpeg', category: 'bedsheets' }
+      { id: 1, name: 'Egyptian Cotton Bedsheet Set', price: 500, image: 'WhatsApp Image 2026-05-12 at 10.05.34 PM (1).jpeg', category: 'bedsheets' },
+      { id: 2, name: 'Velvet Cushion Cover', price: 350, image: 'WhatsApp Image 2026-05-12 at 10.05.35 PM (1).jpeg', category: 'cushions' },
+      { id: 3, name: 'Luxury Comforter Set', price: 450, image: 'WhatsApp Image 2026-05-12 at 10.05.36 PM (1).jpeg', category: 'comforters' },
+      { id: 4, name: 'Knitted Throw Blanket', price: 500, image: 'WhatsApp Image 2026-05-12 at 10.05.37 PM (1).jpeg', category: 'blankets' },
+      { id: 5, name: 'Silk Pillowcase Pair', price: 460, image: 'WhatsApp Image 2026-05-12 at 10.05.38 PM (1).jpeg', category: 'bedding-sets' },
+      { id: 6, name: 'Linen Duvet Cover', price: 650, image: 'WhatsApp Image 2026-05-12 at 10.05.39 PM (1).jpeg', category: 'bedding-sets' },
+      { id: 7, name: 'Quilted Bedspread', price: 280, image: 'WhatsApp Image 2026-05-12 at 10.05.40 PM.jpeg', category: 'bedsheets' },
+      { id: 8, name: 'Hotel Collection Sheet', price: 510, image: 'WhatsApp Image 2026-05-12 at 10.05.40 PM (1).jpeg', category: 'bedsheets' }
     ];
 
     function generateProductCard(product) {
       return `
         <div class="product-card">
           <div class="product-overlay">
-            <button class="icon-btn" title="Add to Wishlist" onclick="event.stopPropagation(); alert('Added to wishlist');">❤️</button>
+            <button class="icon-btn" title="Add to Wishlist" onclick="event.stopPropagation(); alert('Added to wishlist');"></button>
             <button class="icon-btn" title="Quick View" onclick="event.stopPropagation(); openProduct(${product.id});">👁️</button>
           </div>
           <img src="${product.image}" alt="${product.name}" class="product-image" onclick="openProduct(${product.id})" style="cursor:pointer;">
           <div class="product-info" onclick="openProduct(${product.id})" style="cursor:pointer;">
             <h3>${product.name}</h3>
-            <div class="product-price">$${product.price}</div>
+            <div class="product-price">₹${product.price}</div>
           </div>
         </div>
       `;
@@ -883,7 +883,7 @@
 
       document.getElementById('pd-image').src = product.image;
       document.getElementById('pd-name').textContent = product.name;
-      document.getElementById('pd-price').textContent = '$' + product.price;
+      document.getElementById('pd-price').textContent = '₹' + product.price;
 
       navigateTo('product-detail');
     }
